@@ -135,24 +135,33 @@ details p{padding:0 0 20px;color:#33445a;max-width:36em}
 #bar.on{transform:none;visibility:visible}
 @media(min-width:900px){#bar{display:none}}
 
-@media(max-width:1100px) and (min-width:900px){.dr{height:56%;left:320px}.hero .in{grid-template-columns:minmax(0,1fr) 360px}}
+@media(max-width:1100px) and (min-width:700px){
+ .hero .in{grid-template-columns:minmax(0,1fr) 350px;gap:0 28px}
+ h1{font-size:clamp(44px,6.2vw,62px);margin-top:20px}
+ #cd{margin-top:0;padding-top:20px;gap:18px}#cd b{font-size:28px}
+ .when{font-size:18px}.when b{font-size:23px}
+ .dr{left:345px;height:calc(100% - 430px)}
+}
+@media(max-width:699px) and (orientation:landscape){.hero .dr{display:none!important}.hero #book{margin-top:22px!important}}
 @media(max-width:899px){
  body{font-size:17px}
+ .two,.row,.abeer .in,.sheet .in,.who .in,.qa .in{grid-template-columns:minmax(0,1fr)}
+ .row{gap:14px;padding-block:30px}
+ .paper div{padding-inline:22px}
+ .who .txt{padding-bottom:0}.who img{max-width:420px;margin:auto}
+ .end{padding-bottom:120px}
+}
+@media(max-width:699px){
  .hero .in{display:flex;flex-direction:column;align-items:stretch;padding:18px 16px 32px;min-height:0;max-width:560px}
  .curve{top:290px;height:340px}
  .hero .brand,.hero h1,.hero .when{position:relative;z-index:2}
  .say{display:contents}.hero h1,.hero .when{text-align:center}
  .brand{text-align:center;font-size:19px}
  h1{font-size:clamp(42px,13.2vw,74px);margin-top:14px}
- .when{margin-top:10px;font-size:16px}.when b{font-size:20px}
+ .when{margin-top:18px;font-size:16px}.when b{font-size:20px}
  #cd{order:3;justify-content:center;gap:16px;padding:0;margin:24px 0 0;position:relative;z-index:2}
  .dr{position:relative;display:block;left:auto;height:auto;width:calc(100% + 32px);margin:2px -16px 0;order:1;-webkit-mask:linear-gradient(#000 80%,transparent);mask:linear-gradient(#000 80%,transparent)}
  #book{margin-top:-46%;order:2}
- .two,.row,.abeer .in,.sheet .in,.who .in,.qa .in{grid-template-columns:minmax(0,1fr)}
- .row{gap:14px;padding-block:30px}
- .paper div{padding-inline:22px}
- .who .txt{padding-bottom:0}.who img{max-width:420px;margin:auto}
- .end{padding-bottom:120px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#bar{transition:none}}
 </style>
